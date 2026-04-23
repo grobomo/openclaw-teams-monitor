@@ -1,0 +1,23 @@
+{
+  "bot_signature": "--your-bot-signature",
+  "context_window": 30,
+  "max_message_age_seconds": 600,
+  "verify_sends": true,
+  "chats": [
+    {
+      "id": "19:your-chat-id@thread.v2",
+      "label": "My Group Chat",
+      "access": "read-write",
+      "section": "custom",
+      "style": "clean",
+      "note": "Description of this chat"
+    },
+    {
+      "id": "19:another-chat@thread.v2",
+      "label": "Monitor Only Chat",
+      "access": "read-only",
+      "section": "custom",
+      "note": "Read-only monitoring"
+    }
+  ]
+}
